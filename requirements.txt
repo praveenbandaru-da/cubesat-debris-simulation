@@ -1,0 +1,6 @@
+sgp4==2.27
+numpy==2.2.6
+scipy==1.15.3
+pandas==2.3.3
+pyyaml==6.0.4
+pytest==9.2.0

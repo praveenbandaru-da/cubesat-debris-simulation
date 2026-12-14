@@ -1,0 +1,2 @@
+Blender vs CSV check: 88 ok, 0 mismatches over 11 frames (1..4321)
+

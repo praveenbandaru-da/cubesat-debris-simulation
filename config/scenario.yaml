@@ -1,0 +1,43 @@
+ingest:
+  raw_dir: data/raw
+  processed_dir: data/processed
+  groups:
+    - fengyun-1c-debris
+    - cosmos-2251-debris
+    - iridium-33-debris
+
+screening:
+  margin_km: 50
+
+time:
+  start_utc: auto
+  duration_days: 3
+  step_s: 60
+  max_epoch_age_days: 7
+
+cubesat:
+  name: REF-4U
+  form_factor: 4U
+  size_cm: [10, 10, 40]
+  mass_kg: 6.0
+  altitude_km: 800
+  ecc: 0.0
+  inclination_deg: 85
+  raan_deg: 0
+  arg_latitude_deg: 0
+  use_j2: true
+
+proximity:
+  top_n: 8
+  refine_below_km: 600
+  flag_miss_km: 50
+  flag_top_k: 3
+  telemetry_window_min: 30
+  telemetry_step_s: 5
+
+display:
+  d_min: 3.0           # Blender units, nearest displayed distance
+  d_max: 12.0          # Blender units, farthest displayed distance
+  rho0_km: 10.0        # log scale knee
+  rho_max_km: auto     # auto = largest separation in the ranked set
+  fps: 24
